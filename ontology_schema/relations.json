@@ -1,0 +1,495 @@
+{
+  "version": "SWDO_v1.1",
+  "status": "expert_adjudicated_v1_1",
+  "properties": [
+    {
+      "id": "swdo:realizes",
+      "definition": "Utterance-level act realizes a session-level stance/intention.",
+      "inverse_ids": [
+        "swdo:realized-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 52,
+        "heading": "realizes"
+      },
+      "prop_id": "PROP-01"
+    },
+    {
+      "id": "swdo:elicits",
+      "definition": "Helper-side act/intent/stance elicits a client-side response.",
+      "inverse_ids": [
+        "swdo:elicited-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 57,
+        "heading": "elicits"
+      },
+      "prop_id": "PROP-02"
+    },
+    {
+      "id": "swdo:responds-to",
+      "definition": "Helper act responds to prior client response or state.",
+      "inverse_ids": [
+        "swdo:response-triggered-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 62,
+        "heading": "responds-to"
+      },
+      "prop_id": "PROP-03"
+    },
+    {
+      "id": "swdo:precedes",
+      "definition": "Temporal/process ordering relation.",
+      "inverse_ids": [
+        "swdo:follows"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 67,
+        "heading": "precedes"
+      },
+      "prop_id": "PROP-04"
+    },
+    {
+      "id": "swdo:precondition-for",
+      "definition": "State or stance is a precondition for a strategy/intention.",
+      "inverse_ids": [
+        "swdo:has-precondition"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 72,
+        "heading": "precondition-for"
+      },
+      "prop_id": "PROP-05"
+    },
+    {
+      "id": "swdo:escalates-to",
+      "definition": "Risk event escalates to higher-intensity disposition.",
+      "inverse_ids": [
+        "swdo:escalated-from"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 77,
+        "heading": "escalates-to"
+      },
+      "prop_id": "PROP-06"
+    },
+    {
+      "id": "swdo:triggers-override",
+      "definition": "Verified imminent severe harm risk or statutory mandatory-reporting event triggers protective duty and confidentiality-override protocol (target restricted to procedural rights/duty nodes such as swdo:F2_Seed_RightsAsEcology).",
+      "inverse_ids": [
+        "swdo:override-triggered-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 82,
+        "heading": "triggers-override"
+      },
+      "prop_id": "PROP-07",
+      "adjudication_note": "保留属性 swdo:triggers-override，将其逆关系名由主宾倒置的 overrides-privacy-for 修正为被动式 swdo:override-triggered-by；定义域与值域严格收紧为“经核实存在即刻可预见严重伤害风险或法定强制报告事件时，触发保护义务与保密例外流程（终点限定为流程性职责节点如F2_Seed_RightsAsEcology，不直接覆盖一般数据合规节点）”。"
+    },
+    {
+      "id": "swdo:assesses",
+      "definition": "Helper act assesses a risk or outcome variable.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 87,
+        "heading": "assesses"
+      },
+      "prop_id": "PROP-08"
+    },
+    {
+      "id": "swdo:composes",
+      "definition": "Utterance-level concept composes session-level concept.",
+      "inverse_ids": [
+        "swdo:component-of"
+      ],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 91,
+        "heading": "composes"
+      },
+      "prop_id": "PROP-09"
+    },
+    {
+      "id": "swdo:orthogonal-to",
+      "definition": "Two axes apply simultaneously without hierarchy.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 96,
+        "heading": "orthogonal-to"
+      },
+      "prop_id": "PROP-10"
+    },
+    {
+      "id": "swdo:derives-from",
+      "definition": "Concept derives from a named theoretical source.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 100,
+        "heading": "derives-from"
+      },
+      "prop_id": "PROP-11"
+    },
+    {
+      "id": "swdo:targets",
+      "definition": "Helper act targets a state concept.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 104,
+        "heading": "targets"
+      },
+      "prop_id": "PROP-12"
+    },
+    {
+      "id": "swdo:motivates",
+      "definition": "State concept motivates an ethical/privacy concern.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 108,
+        "heading": "motivates"
+      },
+      "prop_id": "PROP-13"
+    },
+    {
+      "id": "swdo:equivalent-scheme-to",
+      "definition": "Two coding schemes are semantically parallel.",
+      "inverse_ids": [],
+      "review_status": "expert_adjudicated_v1_1",
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 112,
+        "heading": "equivalent-scheme-to"
+      },
+      "prop_id": "PROP-14"
+    },
+    {
+      "prop_id": "PROP-16",
+      "id": "swdo:mitigates",
+      "definition": "Helper stance or technique softens or mitigates a negative/resistant client state or sustain-talk subset.",
+      "inverse_ids": [
+        "swdo:mitigated-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1"
+    },
+    {
+      "prop_id": "PROP-17",
+      "id": "swdo:informs",
+      "definition": "Verified risk-level assessment informs service-system navigation or crisis-escalation linkage under threshold conditions.",
+      "inverse_ids": [
+        "swdo:informed-by"
+      ],
+      "review_status": "expert_adjudicated_v1_1"
+    },
+    {
+      "prop_id": "PROP-18",
+      "id": "swdo:parallel-scheme-to",
+      "definition": "Symmetric structural comparison noting two ordinal risk schemes are parallel instruments without claiming direct label equivalence.",
+      "inverse_ids": [
+        "swdo:parallel-scheme-to"
+      ],
+      "review_status": "expert_adjudicated_v1_1"
+    },
+    {
+      "prop_id": "PROP-19",
+      "id": "swdo:related-to",
+      "definition": "Symmetric cross-perspective measurement association between concepts assessed from distinct rater viewpoints (e.g., client vs observer).",
+      "inverse_ids": [
+        "swdo:related-to"
+      ],
+      "review_status": "expert_adjudicated_v1_1"
+    }
+  ],
+  "assertions": [
+    {
+      "subject": "swdo:F3_CultivatingChangeTalk",
+      "predicate": "swdo:elicits",
+      "object": "swdo:F6_ChangeLanguage",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1500,
+        "heading": null
+      },
+      "rel_id": "REL-001"
+    },
+    {
+      "subject": "swdo:F3_SofteningSustainTalk",
+      "predicate": "swdo:mitigates",
+      "object": "swdo:F6_ChangeLanguage",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1502,
+        "heading": null
+      },
+      "rel_id": "REL-002",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F3_SofteningSustainTalk —[swdo:mitigates]→ swdo:F6_ChangeLanguage（作用范围限定于F6_ChangeLanguage中的负向效价子集sustain talk/维持现状话语，在MI扩展层与REL-001配对使用）"
+    },
+    {
+      "subject": "swdo:F4_Evocation",
+      "predicate": "swdo:elicits",
+      "object": "swdo:F6_ChangeLanguage",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1504,
+        "heading": null
+      },
+      "rel_id": "REL-003"
+    },
+    {
+      "subject": "swdo:F5_OARS_Question_Open",
+      "predicate": "swdo:elicits",
+      "object": "swdo:F6_UtteranceExploration",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1506,
+        "heading": null
+      },
+      "rel_id": "REL-004",
+      "adjudication_decision": "保留",
+      "adjudication_note": "保留原三元组 swdo:F5_OARS_Question_Open —[swdo:elicits]→ swdo:F6_UtteranceExploration（在关系注释中声明elicits表示促进性/倾向性引发而非决定论因果，且当存在自杀/安全线索时须让位于直接风险核实）。"
+    },
+    {
+      "subject": "swdo:F5_OARS_Reflection_Simple",
+      "predicate": "swdo:responds-to",
+      "object": "swdo:F6_DialogueActs",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1508,
+        "heading": null
+      },
+      "rel_id": "REL-005",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_OARS_Reflection_Simple —[swdo:responds-to]→ swdo:F6_DialogueActs（并声明非排他性：简单反映可回应来电者任意前序陈述、情绪表达F1_EmotionLabels或改变语言F6_ChangeLanguage，不以改变语言为唯一对象）"
+    },
+    {
+      "subject": "swdo:F5_OARS_Reflection_Complex",
+      "predicate": "swdo:responds-to",
+      "object": "swdo:F6_ChangeLanguage",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1510,
+        "heading": null
+      },
+      "rel_id": "REL-006",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_OARS_Reflection_Complex —[swdo:responds-to]→ swdo:F6_ChangeLanguage（保留该MI核心战略回应边，同时在值域说明中增补swdo:F6_DialogueActs为非排他回应对象，明确复杂反映同样可回应一般深层情绪与矛盾处境陈述）"
+    },
+    {
+      "subject": "swdo:F5_Reframe",
+      "predicate": "swdo:targets",
+      "object": "swdo:F1_TopicLifeDomain",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1512,
+        "heading": null
+      },
+      "rel_id": "REL-007",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_Reframe —[swdo:targets]→ swdo:F1_TopicLifeDomain（在核心层将重构靶标界定为来电者对所处困扰与经历的意义/效价解释视角；指向扩展层F1_CognitiveDistortions仅作CBT专项语料特例，且严禁在受虐等现实危机未核实前使用）"
+    },
+    {
+      "subject": "swdo:F5_ClinicalInquiryDomains",
+      "predicate": "swdo:assesses",
+      "object": "swdo:F7_DepressionSeverity_D4",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1514,
+        "heading": null
+      },
+      "rel_id": "REL-008",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_ClinicalInquiryDomains —[swdo:assesses]→ swdo:F7_DepressionSeverity_D4（限定在扩展元数据层D4临床问诊语料内部成立，表征八类症状探查支撑抑郁严重度评定，不用于首次接触热线诊断推断）"
+    },
+    {
+      "subject": "swdo:F5_OARS_Affirm",
+      "predicate": "swdo:realizes",
+      "object": "swdo:F3_Acceptance",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1516,
+        "heading": null
+      },
+      "rel_id": "REL-009",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_OARS_Affirm —[swdo:realizes]→ swdo:F3_Acceptance（将谓词由composes改为PROP-01 swdo:realizes，表征单轮肯定行为是全局接纳姿态的外显体现之一，而非可加总构成成分）"
+    },
+    {
+      "subject": "swdo:F5_OARS_Reflection_Complex",
+      "predicate": "swdo:realizes",
+      "object": "swdo:F3_Empathy_SessionGlobal",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1518,
+        "heading": null
+      },
+      "rel_id": "REL-010",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F5_OARS_Reflection_Complex —[swdo:realizes]→ swdo:F3_Empathy_SessionGlobal（将谓词由composes改为PROP-01 swdo:realizes，明确深度复杂反映是高共情全局分的典型行为体现与证据锚点，但单句复杂反映不可直接折算整段共情等级）"
+    },
+    {
+      "subject": "swdo:F7_RiskLevel_UMD4",
+      "predicate": "swdo:triggers-override",
+      "object": "swdo:F2_Seed_RightsAsEcology",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1522,
+        "heading": null
+      },
+      "rel_id": "REL-012",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F7_RiskLevel_UMD4 —[swdo:triggers-override]→ swdo:F2_Seed_RightsAsEcology（严格条件化：仅当经当次安全澄清确认为即刻、可预见严重自伤生命危险[如Severe紧迫危机]且符合法定保护阈值时，触发保密例外与保护性干预流程；泛自杀线索伞F7_Suicidality不自动触发）"
+    },
+    {
+      "subject": "swdo:F7_RiskLevel_UMD4",
+      "predicate": "swdo:informs",
+      "object": "swdo:F2_Seed_ServiceSystemNavigation",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1526,
+        "heading": null
+      },
+      "rel_id": "REL-014",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F7_RiskLevel_UMD4 —[swdo:informs]→ swdo:F2_Seed_ServiceSystemNavigation（附加高危阈值条件：仅当评定为Moderate/Severe高风险档位时，驱动危机升级转介与紧急安全资源衔接；不再指向已移出核心的精神科F7_TreatmentPlan）"
+    },
+    {
+      "subject": "swdo:F7_SuicideScreening_Utterance",
+      "predicate": "swdo:assesses",
+      "object": "swdo:F7_Suicidality",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1528,
+        "heading": null
+      },
+      "rel_id": "REL-015"
+    },
+    {
+      "subject": "swdo:F1_PII",
+      "predicate": "swdo:motivates",
+      "object": "swdo:F3_Ethics_Privacy",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1532,
+        "heading": null
+      },
+      "rel_id": "REL-017"
+    },
+    {
+      "subject": "swdo:F3_Autonomy_UtteranceLevel",
+      "predicate": "swdo:realizes",
+      "object": "swdo:F3_Autonomy_SessionGlobal",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1534,
+        "heading": null
+      },
+      "rel_id": "REL-018"
+    },
+    {
+      "subject": "swdo:F5_HillEIA_Stages",
+      "predicate": "swdo:orthogonal-to",
+      "object": "swdo:F5_MI_BehaviourCodes",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1536,
+        "heading": null
+      },
+      "rel_id": "REL-019"
+    },
+    {
+      "subject": "swdo:F6_ChangeLanguage",
+      "predicate": "swdo:orthogonal-to",
+      "object": "swdo:F5_HillEIA_Stages",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1538,
+        "heading": null
+      },
+      "rel_id": "REL-020"
+    },
+    {
+      "subject": "swdo:F7_RiskLevel_UMD4",
+      "predicate": "swdo:parallel-scheme-to",
+      "object": "swdo:F7_SuicideRisk_D4",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "source_ref": {
+        "path": "sources/ontology/ontology_v0.1.ttl",
+        "line_start": 1540,
+        "heading": null
+      },
+      "rel_id": "REL-021",
+      "adjudication_decision": "修正挂接或定义",
+      "adjudication_note": "swdo:F7_RiskLevel_UMD4 —[swdo:parallel-scheme-to]→ swdo:F7_SuicideRisk_D4（对称关系；仅声明两套四级风险序数量表在结构上平行对照，严禁未经跨语料临床阈值校准直接作等价训练标签互换）"
+    },
+    {
+      "rel_id": "REL-022",
+      "subject": "swdo:F3_BLRI_InnerPattern",
+      "predicate": "swdo:related-to",
+      "object": "swdo:F3_Empathy_SessionGlobal",
+      "review_status": "expert_adjudicated_v1_1",
+      "executable": false,
+      "adjudication_decision": "added_from_PARENT-026",
+      "adjudication_note": "swdo:F3_BLRI_InnerPattern —[subClassOf]→ swdo:F3（在扩展元数据层直挂F3，取消对核心观察者全局量表 swdo:F3_Empathy_SessionGlobal 的 subClassOf 继承，两者改记 swdo:related-to 跨视角测量关联）"
+    }
+  ]
+}

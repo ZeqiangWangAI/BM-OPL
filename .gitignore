@@ -1,0 +1,30 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+
+# Strictly never commit raw clinical datasets, private transcripts, checkpoints, or secrets
+/artifacts/
+/data/
+/checkpoints/
+/runs/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npz
+*.jsonl
+!results_summary/*.jsonl
+*.env
+.env*
+*token*
+*secret*
+assets/
+results/
+results_summary/
+*.png
+*.pdf
