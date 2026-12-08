@@ -104,6 +104,20 @@ BM-OPL/
 
 ---
 
+## Open-Source Pretrained Weights (Hugging Face)
+
+All five sub-10B BM-OPL models are released under Apache-2.0 with sanitized LoRA adapters, FP32 decision heads, and bilingual (English + Chinese) 150-label documentation:
+
+| Model | Base Architecture | Parameters | Inference Memory |
+|---|---|---:|---|
+| [JohnWang10086/BM-OPL-GS1-9B](https://huggingface.co/JohnWang10086/BM-OPL-GS1-9B) | `bigai/GS1-9B` | 8.8B | ~34.5 GB (BF16) / ~18 GB (8-bit) |
+| [JohnWang10086/BM-OPL-Clef-Flash-9.4B](https://huggingface.co/JohnWang10086/BM-OPL-Clef-Flash-9.4B) | `Cloudflare/clef-flash` | 9.4B | ~22 GB (BF16) |
+| [JohnWang10086/BM-OPL-GS1-4B](https://huggingface.co/JohnWang10086/BM-OPL-GS1-4B) | `bigai/GS1-4B` | 4.7B | ~18.5 GB (BF16) / ~9.5 GB (8-bit) |
+| [JohnWang10086/BM-OPL-GS1-2B](https://huggingface.co/JohnWang10086/BM-OPL-GS1-2B) | `bigai/GS1-2B` | 2.2B | ~9.0 GB (BF16) / ~4.8 GB (8-bit) |
+| [JohnWang10086/BM-OPL-GS1-0.8B](https://huggingface.co/JohnWang10086/BM-OPL-GS1-0.8B) | `bigai/GS1-0.8B` | 0.8B | ~3.6 GB (BF16) |
+
+---
+
 ## License
 
 Released under the [Apache License 2.0](LICENSE).

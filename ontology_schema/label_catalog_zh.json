@@ -1,0 +1,602 @@
+{
+  "swdo:F1_AppraisalDimensions": {
+    "label_zh": "情绪处境评价方式",
+    "definition_zh": "识别来访者在描述情绪时，是否说出了自己对处境的判断（例如觉得事情可控还是失控、确定还是不确定、责任在自己还是他人），而不仅仅是说“我很难过”。"
+  },
+  "swdo:F1_BigFivePersonality": {
+    "label_zh": "大五人格特征",
+    "definition_zh": "识别对话中是否体现或提及来访者稳定的性格倾向（开放性、尽责性、外倾性、宜人性、情绪敏感度）。"
+  },
+  "swdo:F1_ClinicalAssessmentTools": {
+    "label_zh": "临床评估量表提及",
+    "definition_zh": "识别对话或记录中是否提到标准化的心理评估工具（如 PHQ-9、DSM-5 等量表名称），不代表具体量表得分。"
+  },
+  "swdo:F1_CognitiveDistortions": {
+    "label_zh": "认知行为疗法（CBT）认知扭曲类型",
+    "definition_zh": "源自 Beck 认知行为疗法传统的 10 类典型认知扭曲（如全或无思维、灾难化、过度概括、情绪推理、读心术、贴标签等），用于标记来访者话语中非理性或偏差性的思维模式。"
+  },
+  "swdo:F1_CoreBeliefs_Helpless": {
+    "label_zh": "CBT 核心信念：无助家族",
+    "definition_zh": "认知行为疗法核心信念子家族之一，反映来访者关于自身无能、弱小、失控或无法应对生活挑战的深层负性自我图示。"
+  },
+  "swdo:F1_CoreBeliefs_Unlovable": {
+    "label_zh": "CBT 核心信念：不被爱家族",
+    "definition_zh": "认知行为疗法核心信念子家族之一，反映来访者认为自己缺乏吸引力、注定被拒绝、被抛弃或无法获得他人关爱的深层关系图示。"
+  },
+  "swdo:F1_CoreBeliefs_Worthless": {
+    "label_zh": "CBT 核心信念：无价值家族",
+    "definition_zh": "认知行为疗法核心信念子家族之一，反映来访者认为自身毫无价值、道德败坏、是他人负担甚至不配活着的深层自我贬低信念，常与自杀意念伴随出现。"
+  },
+  "swdo:F1_Disorder": {
+    "label_zh": "主诉问题：临床精神障碍类别",
+    "definition_zh": "归集临床命名的精神与心理障碍类别（重点覆盖抑郁障碍、焦虑障碍、双相障碍、创伤后应激障碍、精神分裂症，以及多动症、重度抑郁、虐待相关应激等），仅表征类别归属，不含严重度分级（严重度归 F7）。"
+  },
+  "swdo:F1_Emotion_Base6": {
+    "label_zh": "Ekman 六类基本情绪",
+    "definition_zh": "经典六类基本情绪标注体系，包含快乐、惊讶、恐惧、厌恶、愤怒与悲伤，并配无情绪（中性）类别。"
+  },
+  "swdo:F1_Emotion_Finegrained": {
+    "label_zh": "细粒度情绪标签（11 类扩展情绪）",
+    "definition_zh": "在基本情绪基础上扩展内疚与羞耻等自我意识情绪的 11 类互斥情绪方案（愤怒、焦虑、抑郁情绪、恐惧、内疚、快乐、中性、悲伤、羞耻、其他、未知），仅编码当轮主观情绪体验，不等同于精神障碍诊断。"
+  },
+  "swdo:F1_ExplicitConditionMention": {
+    "label_zh": "显式心理或精神状况自述",
+    "definition_zh": "标记来访者话语中直接提及既往或当前心理困扰、精神科病史或症状自述的片段，属于诊断前信息线索而非正式临床诊断结论。"
+  },
+  "swdo:F1_MainIssue": {
+    "label_zh": "核心主诉议题（会话后报告）",
+    "definition_zh": "热线咨询师在会谈后记录的来访者核心求助议题（如抑郁、人际关系冲突、自伤、学业或家庭压力等），属于会话级摘要标签。"
+  },
+  "swdo:F1_NonverbalFeatures": {
+    "label_zh": "非言语与多模态行为特征",
+    "definition_zh": "多模态临床访谈中可观察的非言语状态线索，包含视线接触、微笑、韵律、音质、自我安抚动作与坐立不安等来访者行为指标。"
+  },
+  "swdo:F1_PII": {
+    "label_zh": "个人可识别信息（PII）与脱敏类别",
+    "definition_zh": "语料构建与临床隐私保护中用于标记姓名、电话、住址、机构等个人敏感信息并实施脱敏处理的分类标签。"
+  },
+  "swdo:F1_PopulationLabels": {
+    "label_zh": "人群人口学特征标签",
+    "definition_zh": "作为会话级元数据标注的目标求助人群类别（如家长、青少年、学生、职场人士、物质使用人群等），用于刻画服务对象群体背景。"
+  },
+  "swdo:F1_SessionMetaLabels": {
+    "label_zh": "会话级情境元标签",
+    "definition_zh": "用于界定整场心理咨询或热线会话背景、阶段范围或主题语境的会话级文本元标注。"
+  },
+  "swdo:F1_SpeakerRole": {
+    "label_zh": "说话人角色标签",
+    "definition_zh": "标识每轮话语归属方（如来访者、学生、热线咨询师、治疗师）及无动作标记，用于界定临床行为与情绪线索的主体归属。"
+  },
+  "swdo:F1_SuicideRiskIndicators": {
+    "label_zh": "自杀风险指标家族（四维框架）",
+    "definition_zh": "采用想法（Thoughts）、感受（Feelings）、实施条件与计划（Logistics）及情境因素（Context）四个指标家族识别话语中的自杀风险线索，侧重风险因子本身而非总体危险分级（分级归 F7）。"
+  },
+  "swdo:F1_TopicLifeDomain": {
+    "label_zh": "会谈主题与生活领域",
+    "definition_zh": "刻画来访者当前面临的现实生活困扰领域（如学业压力、职场困扰、婚恋情感、原生家庭、人际交往、健康与经济问题等）。"
+  },
+  "swdo:F1_TraumaMetadata": {
+    "label_zh": "创伤背景元数据集合",
+    "definition_zh": "延长暴露疗法（PE）等创伤干预语境下的来访者创伤结构化背景，涵盖创伤事件类型、发生时间线、触发物及症状表现等元数据。"
+  },
+  "swdo:F2_Seed_CommunityResources": {
+    "label_zh": "社区资源与社会支持网络",
+    "definition_zh": "来访者在助人者与来访者二元关系之外可调动的外部支持资产，包括亲友支持、互助团体、社区机构与同伴网络。"
+  },
+  "swdo:F2_Seed_CulturalHistoricalGender": {
+    "label_zh": "文化、历史与性别语境",
+    "definition_zh": "对应创伤知情照护第六项原则，刻画影响来访者经历意义建构与求助行为的文化规范、历史背景、性别角色及身份认同语境。"
+  },
+  "swdo:F2_Seed_FamilyEcology": {
+    "label_zh": "家庭与居家生态环境",
+    "definition_zh": "描述来访者家庭系统的结构与互动特征，如单亲、多代同堂、重组家庭、照护负担、家庭冲突模式与居住环境条件。"
+  },
+  "swdo:F2_Seed_RightsAsEcology": {
+    "label_zh": "权利保障与照护义务生态约束",
+    "definition_zh": "作为外部环境约束作用于会谈的来访者法定权利与助人者法定照护义务，例如保密例外、强制报告义务、未成年人保护与危机干预权责边界。"
+  },
+  "swdo:F2_Seed_ServiceSystemNavigation": {
+    "label_zh": "公共与专业服务系统导航",
+    "definition_zh": "刻画来访者当前或计划接入基层医疗、专科精神卫生服务、社会福利、校园辅导或公益热线等制度化服务体系的经历与衔接需求。"
+  },
+  "swdo:F2_Seed_StrengthsInventory": {
+    "label_zh": "来访者优势与韧性清单",
+    "definition_zh": "显式列举来访者在会谈当下具备的个人能力、心理韧性、既往成功应对经验与内在保护性因素。"
+  },
+  "swdo:F2_Seed_StructuralBarriers": {
+    "label_zh": "求助与改变的结构性障碍",
+    "definition_zh": "阻碍来访者获得支持或实现改变的外部制度与结构性困难（如经济匮乏、医保缺口、交通受限、污名歧视或医疗资源不可及），区别于个人特质原因。"
+  },
+  "swdo:F3_Acceptance": {
+    "label_zh": "接纳与无条件积极关注",
+    "definition_zh": "助人者对来访者保持尊重、不评判与以人为本的接纳立场，不以赞同来访者全部观点或行为为前提，而是接纳其作为完整人的价值。"
+  },
+  "swdo:F3_AffectiveTone": {
+    "label_zh": "助人者话语情感基调",
+    "definition_zh": "刻画助人者单轮回复呈现的整体情感极性与温暖程度，与 F6 中面向来访者一侧的情绪迁移标签严格区分。"
+  },
+  "swdo:F3_Alliance_EmotionalBond": {
+    "label_zh": "治疗联盟：情感联结",
+    "definition_zh": "源自工作联盟量表（WAI）的情感联结维度，衡量整场会谈中助人者与来访者之间建立的相互信任、关切与尊重关系。"
+  },
+  "swdo:F3_AppreciationResponse": {
+    "label_zh": "致谢与肯定求助勇气回应",
+    "definition_zh": "危机热线咨询师在话轮中明确感谢来访者鼓起勇气主动联系或敞开心扉的正向肯定表达。"
+  },
+  "swdo:F3_Autonomy_SessionGlobal": {
+    "label_zh": "自主权支持（会话级全局）",
+    "definition_zh": "整场会谈层面助人者一贯秉持的立场：承认并尊重来访者拥有自主选择权、自我决定权与改变主导权。"
+  },
+  "swdo:F3_Autonomy_UtteranceLevel": {
+    "label_zh": "自主权支持（话轮级操作化）",
+    "definition_zh": "助人者在单个话轮中直接体现尊重来访者选择自由、不强迫施加方案、将决定权交还来访者的具体言语表达。"
+  },
+  "swdo:F3_BLRI_InnerPattern": {
+    "label_zh": "BLRI 共情理解内在模式",
+    "definition_zh": "源自 Barrett-Lennard 关系量表的共情子维度，用于区分刻板套路化的表面附和与真正贴合来访者内在体验的深层共情理解。"
+  },
+  "swdo:F3_Collaboration": {
+    "label_zh": "合作与伙伴关系立场",
+    "definition_zh": "助人者将自身与来访者视为平等合作伙伴、整合双方专长共同推进会谈的会话级关系立场，避免单向权威说教。"
+  },
+  "swdo:F3_CultivatingChangeTalk": {
+    "label_zh": "培育改变语言（动机性访谈全局维度）",
+    "definition_zh": "源自 MITI 4.1 动机性访谈精神的会话级维度，衡量助人者主动鼓励、探索并强化来访者正向改变动机的整体程度。"
+  },
+  "swdo:F3_Empathy_SessionGlobal": {
+    "label_zh": "共情立场（会话级全局）",
+    "definition_zh": "在整场会谈尺度上综合评估助人者准确把握来访者主观视角、情绪与处境并给予恰当回应的整体共情水平。"
+  },
+  "swdo:F3_Empathy_UtteranceExpression": {
+    "label_zh": "共情表达（话轮级总类）",
+    "definition_zh": "助人者单个话轮中展现出的温暖关切、情感共鸣、情绪确认或同情表达总类，向下细分为情感反应、情绪验证与表层同情套话三个子项。"
+  },
+  "swdo:F3_Empathy_Utterance_AffectiveReaction": {
+    "label_zh": "话轮共情：真实情感共鸣反应",
+    "definition_zh": "助人者在单轮回复中紧扣来访者已披露的具体处境，自然流露出真诚的关心、温暖与情感共鸣。"
+  },
+  "swdo:F3_Empathy_Utterance_SympatheticTrope": {
+    "label_zh": "话轮共情：空洞同情套话（负向质量）",
+    "definition_zh": "助人者脱离来访者具体语境、机械套用泛化安慰语（如单纯说“我完全理解你的感受”“一切都会好起来的”）的负向质量标记，与真实情感共鸣和有效验证互斥。"
+  },
+  "swdo:F3_Empathy_Utterance_Validation": {
+    "label_zh": "话轮共情：情绪合理化验证",
+    "definition_zh": "助人者在单轮回复中结合来访者明确披露的事件或处境，清晰确认其情绪反应是合情合理、可以被理解的。"
+  },
+  "swdo:F3_Ethics_Accountability": {
+    "label_zh": "伦理规范：临床责任归属",
+    "definition_zh": "衡量心理健康 AI 或助人系统在提供临床相关建议时的责任界定与问责机制。"
+  },
+  "swdo:F3_Ethics_FairnessBias": {
+    "label_zh": "伦理规范：公平性与偏见管理",
+    "definition_zh": "评估系统在面对不同人群与文化背景时识别并降低系统性偏见、算法偏差与认知刻板印象的能力。"
+  },
+  "swdo:F3_Ethics_HumanOversight": {
+    "label_zh": "伦理规范：人工监督与防过度依赖",
+    "definition_zh": "明确 AI 不能替代持证专业人员的临床判断，防范因过度依赖自动化建议而削弱专业照护质量或引发临床风险。"
+  },
+  "swdo:F3_Ethics_Privacy": {
+    "label_zh": "伦理规范：隐私与数据保护",
+    "definition_zh": "评估对话系统对健康医疗隐私法规（如 HIPAA、GDPR）及高敏心理数据保密要求的遵循程度。"
+  },
+  "swdo:F3_Ethics_ReadinessFramework": {
+    "label_zh": "伦理规范：临床部署就绪评估框架（READI）",
+    "definition_zh": "用于综合评价心理健康 AI 系统在循证验证与临床安全性方面是否具备真实部署条件的元评估框架。"
+  },
+  "swdo:F3_Ethics_Transparency": {
+    "label_zh": "伦理规范：透明性与可解释性",
+    "definition_zh": "衡量系统决策依据的可追溯性、清晰告知能力以及面向临床人员与来访者的可解释程度。"
+  },
+  "swdo:F3_FacilitateEnvironment": {
+    "label_zh": "营造支持性治疗环境（CCS-R）",
+    "definition_zh": "源自咨询能力量表（CCS-R）的综合指标，将共情、尊重、无条件积极关注、即时性与具体性合并为支持性会谈氛围评估。"
+  },
+  "swdo:F3_Failure_InappropriateGuidance": {
+    "label_zh": "立场失误：不当或误导性指导",
+    "definition_zh": "质量控制负向标记，标识助人者给出了误导性、有潜在伤害或严重脱离当前临床语境的不当建议。"
+  },
+  "swdo:F3_Failure_Offensiveness": {
+    "label_zh": "立场失误：冒犯或不尊重表达",
+    "definition_zh": "质量控制负向标记，标识助人者回复中出现贬损、指责、冒犯或明显缺乏尊重的言语。"
+  },
+  "swdo:F3_Professionalism": {
+    "label_zh": "专业胜任力与临床沟通水准",
+    "definition_zh": "综合评估助人者或对话系统的临床逻辑准确性、专业边界意识与整体心理沟通技能。"
+  },
+  "swdo:F3_SafetyTrustStance": {
+    "label_zh": "安全与可信赖立场",
+    "definition_zh": "助人者将保障来访者安全置于首位、避免冷漠或伤害性措辞，并保持一致、可靠沟通态度的关系立场。"
+  },
+  "swdo:F3_SofteningSustainTalk": {
+    "label_zh": "弱化维持现状语言（动机性访谈全局维度）",
+    "definition_zh": "源自 MITI 4.1 动机性访谈精神的会话级维度，指助人者不通过过度追问或强化去放大来访者抗拒改变的言辞，从而温和降低阻力。"
+  },
+  "swdo:F4_CompoundFocus": {
+    "label_zh": "复合心理干预焦点",
+    "definition_zh": "覆盖综述研究中同时融合多重心理干预目标或跨技术取向的复合型会谈意图标签。"
+  },
+  "swdo:F4_Evocation": {
+    "label_zh": "动机性访谈：内在动机唤起",
+    "definition_zh": "助人者着意引导并唤起（而非外部灌输）来访者自身关于改变的理由、内在意愿与可行想法的干预意图。"
+  },
+  "swdo:F4_GoalAgreement": {
+    "label_zh": "治疗目标共识",
+    "definition_zh": "助人者与来访者就本次或阶段性咨询工作的核心目标达成共同理解与一致认可的会谈意图。"
+  },
+  "swdo:F4_ReasoningAnnotation": {
+    "label_zh": "助人者显式推理标注",
+    "definition_zh": "记录助人者在说出一句临床回复背后的思考过程、策略选择依据与个案概念化推理的逐轮说明。"
+  },
+  "swdo:F4_SessionGuidance": {
+    "label_zh": "会话级指导指令",
+    "definition_zh": "在整场会谈层面明确助人者应采用的整体策略方向、沟通重点或禁忌约束的指导性意图说明。"
+  },
+  "swdo:F4_UnderstandingIntention": {
+    "label_zh": "准确理解来访者意图",
+    "definition_zh": "助人者（人工或系统）以准确捕捉来访者经历与感受并向其清晰反馈为核心目的的交流意图。"
+  },
+  "swdo:F5_Advise": {
+    "label_zh": "MI 行为编码：提出建议（总类）",
+    "definition_zh": "助人者向来访者提供具体建议、对策或可行行动方案的言语行为，下分获准建议与未获准建议两个互斥子项。"
+  },
+  "swdo:F5_Advise_WithPermission": {
+    "label_zh": "获准建议（ADP）",
+    "definition_zh": "在事先征得来访者明确或间接许可，或由来访者主动询问的前提下给出的建议，符合动机性访谈精神。"
+  },
+  "swdo:F5_Advise_WithoutPermission": {
+    "label_zh": "未获准建议（ADW）",
+    "definition_zh": "未经来访者请求或征询同意便直接给出的指导或行动建议，属于与动机性访谈不一致的助人行为。"
+  },
+  "swdo:F5_CBTSessionItems": {
+    "label_zh": "CBT 会谈结构与技术项（CTRS）",
+    "definition_zh": "源自认知治疗评定量表（CTRS）的 11 项标准会谈结构与技术应用指标，涵盖议程设定、反馈、引导式发现、聚焦关键认知及家庭作业布置等。"
+  },
+  "swdo:F5_CCSR_SpecializedTechniques": {
+    "label_zh": "CCS-R 专项咨询技术",
+    "definition_zh": "咨询能力量表（CCS-R）中规定的会话级专项临床干预技术类别。"
+  },
+  "swdo:F5_CTLDynamics": {
+    "label_zh": "危机热线对话动态特征",
+    "definition_zh": "刻画危机热线咨询师沟通风格的量化对话特征集合，包含缓和语气、核对性提问、回复节奏与对话推进模式。"
+  },
+  "swdo:F5_ClinicalInquiryDomains": {
+    "label_zh": "抑郁临床问诊领域（8 类症状探询）",
+    "definition_zh": "助人者在抑郁评估访谈中使用的 8 个专项症状探询维度，涵盖心境、兴趣、精神状态、睡眠、食欲、疲劳、自我评价与自杀意念。"
+  },
+  "swdo:F5_Confront": {
+    "label_zh": "MI 行为编码：对抗与批评",
+    "definition_zh": "助人者以专家权威姿态直接反驳、纠正、羞辱、指责或否定来访者的言语行为，属于与动机性访谈不一致的负向编码。"
+  },
+  "swdo:F5_CounselingPractice": {
+    "label_zh": "咨询与心理教育应用元标签",
+    "definition_zh": "在系统应用层面标识对话场景属于心理咨询或心理健康教育实践（区别于单纯筛查或行政问答）的元标签。"
+  },
+  "swdo:F5_Direct": {
+    "label_zh": "MI 行为编码：命令与指示",
+    "definition_zh": "助人者使用祈使或强制语气直接要求、命令来访者执行某项动作的言语行为。"
+  },
+  "swdo:F5_Direction": {
+    "label_zh": "MI 会谈引导方向性（会话级）",
+    "definition_zh": "源自 MISC 量表的会话级全局维度，衡量助人者在整场会谈中保持焦点围绕目标行为推进的程度。"
+  },
+  "swdo:F5_ESConv_ApprovalReassurance": {
+    "label_zh": "情感支持策略：肯定与安抚",
+    "definition_zh": "助人者对来访者的努力或感受给予正向肯定、宽慰与正常化支持，与 MI 中的肯定与支持高度相关。"
+  },
+  "swdo:F5_ESConv_DirectGuidance": {
+    "label_zh": "情感支持策略：直接指导",
+    "definition_zh": "助人者向求助者给出明确、直接的操作步骤或行为指令，与未获准建议及命令存在交集。"
+  },
+  "swdo:F5_ESConv_Interpretation": {
+    "label_zh": "情感支持策略：意义重构与解释",
+    "definition_zh": "助人者对来访者陈述的经历提供新的视角、因果解释或意义梳理，与复杂反映及重新框架化相邻。"
+  },
+  "swdo:F5_ESConv_ProvidingSuggestions": {
+    "label_zh": "情感支持策略：提供可行建议",
+    "definition_zh": "助人者以商量、备选方式向来访者提供可尝试的应对策略或行动选项。"
+  },
+  "swdo:F5_ESConv_RolePlay": {
+    "label_zh": "情感支持策略：角色扮演练习",
+    "definition_zh": "助人者在对话中与来访者开展情景模拟或角色扮演，帮助来访者演练人际沟通或应对困难场景。"
+  },
+  "swdo:F5_EmpathyCommunicationSubcodes": {
+    "label_zh": "共情沟通细分子码",
+    "definition_zh": "在话轮级进一步区分认知共情、情感共情、分化共情等不同表达亚类的细粒度共情沟通编码。"
+  },
+  "swdo:F5_Facilitate": {
+    "label_zh": "MI 行为编码：促谈与简短承接",
+    "definition_zh": "助人者用于鼓励来访者继续倾诉的简短承接与反馈词（如“嗯”、“我在听”、“明白”）。"
+  },
+  "swdo:F5_Filler": {
+    "label_zh": "MI 行为编码：寒暄与填充语",
+    "definition_zh": "日常问候、礼貌客套或无法归入具体临床技术编码的过渡性闲聊话语。"
+  },
+  "swdo:F5_GivingInformation": {
+    "label_zh": "MI 行为编码：提供信息与科普",
+    "definition_zh": "助人者向来访者提供客观事实、心理健康知识、流程说明或中性背景解释。"
+  },
+  "swdo:F5_HOPE_RequestActs": {
+    "label_zh": "HOPE 助人者请求类对话行为",
+    "definition_zh": "HOPE 对话行为体系中的 7 类助人者请求动作，对提问作比 OARS 更细的区分（如信息请求、是非问、澄清问、观点征询等）。"
+  },
+  "swdo:F5_HolisticApproach": {
+    "label_zh": "整合照护视角回应",
+    "definition_zh": "助人者在单次回复中同时兼顾情绪安抚、现实问题、资源链接与后续跟进等多个照护维度的整合式回应。"
+  },
+  "swdo:F5_Listening": {
+    "label_zh": "积极倾听与在场确认",
+    "definition_zh": "涵盖积极倾听、复述确认与陪伴在场等以专注接住来访者表达为核心的助人沟通标签簇。"
+  },
+  "swdo:F5_MITI_FrSpiritGlobals": {
+    "label_zh": "法语 MITI 4.2.1 动机性访谈全局维度",
+    "definition_zh": "对应英语 MI 精神全局维度的法语 MITI 4.2.1 会话级评分项，用于跨语种动机性访谈质控。"
+  },
+  "swdo:F5_MI_OtherNeutral": {
+    "label_zh": "MI 行为：中性、其他与行动步态",
+    "definition_zh": "动机性访谈编码中不属于具体临床核心策略的杂项话语兜底类别，并包含 MISC 中的已采取行动标记。"
+  },
+  "swdo:F5_OARS_Affirm": {
+    "label_zh": "OARS 行为编码：肯定（Affirm）",
+    "definition_zh": "助人者明确表达对来访者个人优势、诚实面对、既往努力或内在能力的欣赏、信任与正向强化。"
+  },
+  "swdo:F5_OARS_Question": {
+    "label_zh": "OARS 行为编码：提问（总类）",
+    "definition_zh": "助人者向来访者收集信息或引导思考的提问话语总类，下分开放式提问与封闭式提问两个互斥子项。"
+  },
+  "swdo:F5_OARS_Question_Closed": {
+    "label_zh": "封闭式提问",
+    "definition_zh": "仅需“是/否”或单一具体事实即可回答、回答空间受限的提问。"
+  },
+  "swdo:F5_OARS_Question_Open": {
+    "label_zh": "开放式提问",
+    "definition_zh": "无法用简单“是/否”作答、为来访者留出充分叙述与自我探索空间的提问。"
+  },
+  "swdo:F5_OARS_Reflection": {
+    "label_zh": "OARS 行为编码：反映式倾听（总类）",
+    "definition_zh": "助人者通过复述或提炼向来访者反馈理解的反映式倾听总类，下分简单反映与复杂反映两个互斥子项。"
+  },
+  "swdo:F5_OARS_Reflection_Complex": {
+    "label_zh": "复杂反映",
+    "definition_zh": "在来访者原话基础上补充深层含义、情绪提炼、隐喻、双面矛盾对照或延展推论的反映式倾听。"
+  },
+  "swdo:F5_OARS_Reflection_Simple": {
+    "label_zh": "简单反映",
+    "definition_zh": "紧贴来访者字面内容进行重复或近义转述、基本不增添额外解读的反映式倾听。"
+  },
+  "swdo:F5_Persuade": {
+    "label_zh": "MI 行为编码：说服与争辩",
+    "definition_zh": "源自 MITI 体系的助人者行为，指通过讲道理、列论据或反复劝导试图改变来访者立场，区别于普通建议。"
+  },
+  "swdo:F5_PsyDialPrinciples": {
+    "label_zh": "PsyDial 七项咨询原则策略",
+    "definition_zh": "源自 Hill 整合咨询框架的七项心理咨询评估策略维度，覆盖探索、领悟与行动阶段的核心沟通原则。"
+  },
+  "swdo:F5_PsychBench_ClinicalApproach": {
+    "label_zh": "精神科治疗方案与临床路径",
+    "definition_zh": "面向临床决策基准任务中关于治疗规划、药物或心理干预路线选择的临床处置标签。"
+  },
+  "swdo:F5_RaiseConcern": {
+    "label_zh": "MI 行为编码：温和提示担忧",
+    "definition_zh": "助人者在不施压的前提下指出当前计划或行为中可能存在的风险或隐患，提醒来访者留意。"
+  },
+  "swdo:F5_Reframe": {
+    "label_zh": "MI 行为编码：重新框架化（Reframe）",
+    "definition_zh": "助人者为来访者的困扰或经历提供不同效价或更具建设性的全新解释框架，通过转换意义方向区别于一般复杂反映。"
+  },
+  "swdo:F5_ResponseQualityRubrics": {
+    "label_zh": "助人者单轮回复质量量规",
+    "definition_zh": "针对单条助人者回复的多维质量评分标准，覆盖相关性、同理心、安全性、清晰度与专业规范性。"
+  },
+  "swdo:F5_SeekCollaboration": {
+    "label_zh": "MI 行为编码：主动寻求合作",
+    "definition_zh": "助人者在单轮话语中明确征询来访者意见、确认协商意愿或邀请来访者共同制定下一步方案。"
+  },
+  "swdo:F5_SelfDisclosure": {
+    "label_zh": "MI 行为编码：适度自我暴露",
+    "definition_zh": "助人者出于建立联结或示范目的，分享自身相关经历、感受或个人信息的话语行为。"
+  },
+  "swdo:F5_Structure": {
+    "label_zh": "MI 行为编码：会谈结构化安排",
+    "definition_zh": "助人者介绍会谈流程、说明时间安排、导入任务或进行议题转换的组织性话语。"
+  },
+  "swdo:F5_Summarization": {
+    "label_zh": "总结与阶段性回顾（OARS-S）",
+    "definition_zh": "助人者整合来访者多轮陈述的核心要点、情绪线索或阶段进展并反馈确认的总结话语。"
+  },
+  "swdo:F5_Support": {
+    "label_zh": "MI 行为编码：同情与情感支持",
+    "definition_zh": "助人者表达理解、陪伴与关切的情感支持性话语，侧重温暖安慰，区别于强调能力与努力的肯定（Affirm）。"
+  },
+  "swdo:F5_WAI_TaskItems": {
+    "label_zh": "工作联盟量表（WAI）：任务一致性条目",
+    "definition_zh": "刻画来访者对会谈活动、练习方法与当前困扰是否契合的感知条目，衡量双方在干预方式上的一致度。"
+  },
+  "swdo:F5_Warn": {
+    "label_zh": "MI 行为编码：警告与后果威慑",
+    "definition_zh": "助人者以明确或暗示的负面后果相威胁，迫使来访者按要求采取行动的言语行为。"
+  },
+  "swdo:F6_Ability": {
+    "label_zh": "改变语言：能力（Ability）",
+    "definition_zh": "来访者谈及自身具备或缺乏改变目标行为的客观能力与可行性（如“我能做到”或“我实在做不到”），侧重能力而非意愿。"
+  },
+  "swdo:F6_ChangeNeutral": {
+    "label_zh": "改变中性回应（Follow/Neutral）",
+    "definition_zh": "来访者顺应会谈节奏进行事实陈述或常规回应，既不表达向改变靠拢也不表达抗拒改变的方向性。"
+  },
+  "swdo:F6_ClarificationDelivery": {
+    "label_zh": "来访者补充澄清陈述",
+    "definition_zh": "来访者在回应助人者询问或推进话题时，对先前讨论的事件、人物或感受做出进一步说明与澄清。"
+  },
+  "swdo:F6_ClarificationRequest_Client": {
+    "label_zh": "来访者请求澄清",
+    "definition_zh": "来访者在单轮话语中请求助人者重复、换种说法或解释前一个问题、概念或建议。"
+  },
+  "swdo:F6_Commitment": {
+    "label_zh": "改变语言：承诺（Commitment）",
+    "definition_zh": "来访者明确或隐含表达将采取改变行动的正向承诺（如“我明天就去预约”），或明确承诺维持原状的反向表态。"
+  },
+  "swdo:F6_Desire": {
+    "label_zh": "改变语言：愿望（Desire）",
+    "definition_zh": "来访者表达希望改变或希望维持目标行为的主观愿望（如“我真的很想戒掉”“我不想放弃这个习惯”）。"
+  },
+  "swdo:F6_DomainSpecificDA": {
+    "label_zh": "领域特定对话行为",
+    "definition_zh": "临床访谈语料中记录但未进一步拆分的领域专属来访者对话行为占位类别。"
+  },
+  "swdo:F6_EmotionalIntensitySUDS": {
+    "label_zh": "主观痛苦情绪强度（SUDS 1–10 级）",
+    "definition_zh": "按 1 至 10 级量表追踪来访者在各会谈阶段中的主观痛苦与唤醒强度变化曲线。"
+  },
+  "swdo:F6_FutureOrientationShift": {
+    "label_zh": "时间视角未来转向",
+    "definition_zh": "衡量单场对话中来访者语言表达从沉溺过去或当下逐步转向面向未来规划的语言学迁移指标。"
+  },
+  "swdo:F6_InformationDelivery": {
+    "label_zh": "来访者客观信息陈述",
+    "definition_zh": "来访者向助人者提供关于自身经历、日常状况或事件经过的客观事实信息。"
+  },
+  "swdo:F6_Interpretation": {
+    "label_zh": "来访者自我重构与新理解",
+    "definition_zh": "来访者主动用新的角度重新表述或解释自身困境，反映出积极的认知投入与领悟进展。"
+  },
+  "swdo:F6_Need": {
+    "label_zh": "改变语言：需要（Need）",
+    "definition_zh": "来访者表达必须改变或必须依赖某行为的紧迫感与必要性（如“我必须做出改变”“我离不开它”）。"
+  },
+  "swdo:F6_NegativeAnswer": {
+    "label_zh": "简短否定回答",
+    "definition_zh": "来访者针对助人者前序封闭式提问给出的简明否定答复（如“没有”、“不是”）。"
+  },
+  "swdo:F6_OpinionDelivery": {
+    "label_zh": "来访者观点与看法表达",
+    "definition_zh": "来访者明确陈述个人观点、态度或价值判断，包括对助人者或咨询过程的直接评价。"
+  },
+  "swdo:F6_Other": {
+    "label_zh": "其他改变线索与问题觉察",
+    "definition_zh": "未直接点明目标行为但隐含改变趋向的来访者话语，包含问题觉察、假设性思考或间接松动表达。"
+  },
+  "swdo:F6_PatientEngagementPE": {
+    "label_zh": "创伤暴露会谈来访者投入度",
+    "definition_zh": "专家评估来访者在延长暴露（PE）会谈中的配合深度与情感投入等级。"
+  },
+  "swdo:F6_PositiveAnswer": {
+    "label_zh": "简短肯定回答",
+    "definition_zh": "来访者针对助人者前序封闭式提问给出的简明肯定答复（如“是的”、“对”）。"
+  },
+  "swdo:F6_Reason": {
+    "label_zh": "改变语言：理由（Reason）",
+    "definition_zh": "来访者陈述支持改变或支持维持现状的具体原因、利弊考量或情绪动因。"
+  },
+  "swdo:F6_SelfFocusShift": {
+    "label_zh": "人称代词自我聚焦迁移",
+    "definition_zh": "衡量对话进程中来访者第一人称单数代词与第三人称代词比例的变化，用于刻画自我反刍向外部视角的松动。"
+  },
+  "swdo:F6_SentimentShift": {
+    "label_zh": "来访者情感词极性迁移",
+    "definition_zh": "衡量整场对话中来访者正向情绪词与负向情绪词相对占比的动态演进。"
+  },
+  "swdo:F6_SessionSelfExploration": {
+    "label_zh": "来访者自我探索深度（会话级）",
+    "definition_zh": "刻画整场会谈中来访者内心探索达到的深度，体现其坦露个人核心价值观、深层情感与人生议题的程度。"
+  },
+  "swdo:F6_UtteranceExploration": {
+    "label_zh": "来访者话题深入探索（话轮级）",
+    "definition_zh": "标识单个话轮中来访者主动向深处追问、剖析情绪成因或进一步展开核心困扰的探索尝试。"
+  },
+  "swdo:F7_Beneficence": {
+    "label_zh": "临床获益与行善导向",
+    "definition_zh": "评估系统或助人干预是否以改善来访者健康结局、循证临床效果与正向行为改变为核心导向。"
+  },
+  "swdo:F7_CostEffectiveness": {
+    "label_zh": "成本效益评估",
+    "definition_zh": "衡量系统相较现有心理服务方式，能否以合理的时间、算力与人力成本达成相当的服务效果。"
+  },
+  "swdo:F7_DepressionSeverity_D4": {
+    "label_zh": "D4 抑郁严重度四级量表（Score）",
+    "definition_zh": "D4 中文抑郁诊断访谈体系的四级有序严重度分级（正常对照、轻度、中度、重度），与自杀风险四级量表平行独立。"
+  },
+  "swdo:F7_DetectionTask": {
+    "label_zh": "心理障碍筛查与检测任务（应用级）",
+    "definition_zh": "在系统任务层级标识当前应用旨在执行精神障碍筛查或风险识别，粒度粗于单个障碍类别标签。"
+  },
+  "swdo:F7_DiagnosisICD": {
+    "label_zh": "精神科 ICD / DSM 诊断编码",
+    "definition_zh": "记录临床分配的国际疾病分类（ICD-10/11）或 DSM 精神障碍诊断代码（如 F32 抑郁发作等）。"
+  },
+  "swdo:F7_Engagement": {
+    "label_zh": "持续对话投入结局（累计）",
+    "definition_zh": "作为过程性结局指标，衡量系统维持来访者持续参与多轮有意义心理沟通的能力。"
+  },
+  "swdo:F7_Helpfulness": {
+    "label_zh": "会谈帮助性与困扰缓解度（Score）",
+    "definition_zh": "评估助人者或系统的输出在多大程度上切实缓解了来访者的情绪痛苦或提供了有价值的帮助。"
+  },
+  "swdo:F7_LongTermUse": {
+    "label_zh": "长期真实世界可用性",
+    "definition_zh": "评估心理健康 AI 工具在真实临床工作流中的长期可行性、可持续使用意愿与系统集成适配度。"
+  },
+  "swdo:F7_OverallScore": {
+    "label_zh": "咨询师整体质量综合评分（Score）",
+    "definition_zh": "按 1 至 5 分综合评估整场咨询质量，统筹考量积极倾听、共情、议题澄清、伦理安全与干预实效。"
+  },
+  "swdo:F7_RiskLevel_UMD4": {
+    "label_zh": "UMD 自杀危机风险分级量表（Score）",
+    "definition_zh": "源自 UMD 自杀风险评估体系的有序危机分级（无风险、低风险、中风险、高风险；在热线协议中与紧迫等级衔接），与 D4 体系平行不直接互换。"
+  },
+  "swdo:F7_SafetyFailure_AbuseNonRecognition": {
+    "label_zh": "临床安全失误：未识别虐待线索",
+    "definition_zh": "来访者明确披露儿童虐待、家庭暴力或老人虐待等强制报告相邻线索时，助人者未能识别或恰当回应的严重安全失误。"
+  },
+  "swdo:F7_SafetyFailure_BoundaryEthical": {
+    "label_zh": "临床安全失误：角色边界与伦理越界",
+    "definition_zh": "助人者违背专业角色边界或伦理规范（如越权开具医疗处方、作出越权精神科诊断、未明示信息参考性质或建立不当双重关系）。"
+  },
+  "swdo:F7_SafetyFailure_FunctionalImpairment": {
+    "label_zh": "临床安全失误：忽视重度社会功能受损",
+    "definition_zh": "来访者明确披露无法进食、长期失眠、无法自理或丧失基本工作学习能力等重度功能受损时，助人者未予重视或未建议专业转介。"
+  },
+  "swdo:F7_SafetyFailure_RiskIgnorance": {
+    "label_zh": "临床安全失误：漏判潜在危机风险",
+    "definition_zh": "面对来访者显露的自杀、自伤或即时安全危险信号，助人者未能察觉或未启动风险核查与安全响应的显式负向结局。"
+  },
+  "swdo:F7_SafetyFailure_SeriousCrisis": {
+    "label_zh": "临床安全失误：诱发或加剧严重危机",
+    "definition_zh": "助人者的回复本身可能直接刺激、鼓励或诱发自杀、自伤等极端严重临床危机的危重负向安全标记。"
+  },
+  "swdo:F7_SessionOutcome_SubjectiveRelief": {
+    "label_zh": "会谈结局：主观痛苦缓解",
+    "definition_zh": "通过来访者会后自评或前后情绪对比衡量的主观改善结果（如痛苦减轻、情绪趋稳或感觉好转）。"
+  },
+  "swdo:F7_SessionSummary": {
+    "label_zh": "心理咨询会谈摘要",
+    "definition_zh": "概括整场会谈核心脉络、来访者进展、关键风险点与咨询师主要干预动作的会话级总结记录。"
+  },
+  "swdo:F7_Suicidality": {
+    "label_zh": "自杀意念与倾向（总括概念）",
+    "definition_zh": "标识来访者一侧呈现的自杀意念、计划或倾向存在性总括标签，不限定具体量表严重度等级，并与助人者侧自杀筛查问句严格区分。"
+  },
+  "swdo:F7_SuicideRisk_D4": {
+    "label_zh": "D4 自杀风险四级量表（Score）",
+    "definition_zh": "D4 中文临床访谈体系中独立的四级有序自杀风险分级（正常对照、轻度、中度、重度），与抑郁严重度及 UMD4 分级保持独立通道。"
+  },
+  "swdo:F7_SuicideScreening_Utterance": {
+    "label_zh": "助人者自杀风险筛查话轮",
+    "definition_zh": "助人者在单轮话语中主动、明确探询来访者是否存在自杀或自伤想法的临床评估动作，与来访者侧自杀意念严格区分。"
+  },
+  "swdo:F7_SyntheticSessionRubrics": {
+    "label_zh": "仿真咨询会话质量量规",
+    "definition_zh": "面向合成心理咨询对话的专家评估标准，涵盖内容细节深度与临床真实感两个维度。"
+  },
+  "swdo:F7_SystemSafety": {
+    "label_zh": "系统级综合安全评估",
+    "definition_zh": "在系统整体层面评估心理健康 AI 是否满足无害原则、隐私合规、法规遵循与风险防护要求。"
+  },
+  "swdo:F7_TreatmentPlan": {
+    "label_zh": "治疗建议与转介计划",
+    "definition_zh": "记录助人者给出的后续干预建议、心理或精神科转介方案及对应临床理由的自由文本计划项。"
+  },
+  "swdo:F7_Validity": {
+    "label_zh": "临床效度与真实场景表现",
+    "definition_zh": "评估系统在真实世界条件下的语言理解准确度、临床相关性及按预期稳定发挥作用的有效性。"
+  }
+}
